@@ -87,6 +87,7 @@ nav {
 
         }
 
+
         #check:checked~ul {
             display: block;
             display: flex;
@@ -105,6 +106,8 @@ nav {
             }
         }
 
+
+
         li {
             display: block;
 
@@ -119,6 +122,18 @@ nav {
         }
 
     }
+
+    input {
+        display: none;
+    }
+
+
+
+
+}
+
+#burger {
+    display: none;
 }
 
 main {
@@ -144,11 +159,21 @@ main {
             padding: 43px;
             color: rgb(1, 0, 0);
 
-            ul {
+            .btn6,
+            .btn7 {
+                display: none;
+            }
+
+            .flexs {
                 display: flex;
-                list-style: none;
-                gap: 5px;
-                margin-bottom: 20px;
+                gap: 15px;
+
+                ul {
+                    display: flex;
+                    list-style: none;
+                    gap: 5px;
+                    margin-bottom: 20px;
+                }
             }
 
             h1 {
@@ -161,7 +186,7 @@ main {
             }
 
             p {
-                margin-bottom: 15px;
+                margin-top: 20px;
 
 
                 button {
@@ -171,6 +196,7 @@ main {
                     background-color: #9B5940;
                     color: white;
                     border-radius: 10px;
+                    margin: 0;
 
                     &:hover {
                         transition: 0.5s;
@@ -189,10 +215,21 @@ main {
                     }
                 }
 
-                .btn1 {
+                .btn2 {
                     background-color: transparent;
+                    min-width: 215px;
+                    min-height: 50px;
                     border: 2px solid white;
+                    margin-bottom: 0;
                 }
+
+                .btn1 {
+                    background-color: #9B5940;
+                    height: 50px;
+                    margin-top: 100px;
+                }
+
+
             }
         }
 
@@ -208,6 +245,7 @@ main {
                 right: 40px;
                 background-color: white;
                 color: black;
+                height: 50px;
             }
 
             .btn4 {
@@ -216,6 +254,7 @@ main {
                 right: 40px;
                 background-color: white;
                 color: black;
+                height: 50px;
             }
 
             .btn3 {
@@ -224,6 +263,7 @@ main {
                 right: 40px;
                 background-color: white;
                 color: black;
+                height: 50px;
             }
         }
     }
@@ -606,6 +646,7 @@ main {
 
     .p5 {
         margin-top: 20px;
+
         .br1 {
             display: none;
         }
@@ -992,6 +1033,16 @@ footer {
                 color: #9B5940;
             }
         }
+
+
+    }
+
+    .griddy1 {
+        display: none;
+
+        button {
+            display: none;
+        }
     }
 
     .h11 {
@@ -1099,7 +1150,7 @@ footer {
 
 
 
-@media (width < 950px) {
+/* @media (width < 950px) {
     * {
         padding: 0;
         margin: 0;
@@ -1234,9 +1285,6 @@ footer {
             margin-top: 150px;
             border-radius: 20px;
             background-image: url("./bccimg.jpg");
-            /*  background-position-x: 30px;
-        background-position-y: 200%;
-        background-size: 92%; */
             background-size: cover;
             display: flex;
 
@@ -1261,9 +1309,7 @@ footer {
                         display: none;
                     }
 
-                    /* .br1 {
-                        display: initial;
-                    } */
+                    
                 }
 
                 p {
@@ -1676,7 +1722,7 @@ footer {
             .mini2 {
                 display: flex;
                 gap: 15px;
-                justify-content: space-between;
+                justify-content: flex-end;
                 flex-wrap: wrap;
 
                 aside {
